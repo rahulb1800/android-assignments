@@ -15,13 +15,16 @@ fun divide(a: Int, b: Int): Int{
 
 fun doSomething(arg1: Int, arg2: Int, operation: (Int, Int) -> Int){
     val result = operation(arg1, arg2)
-    println("Result: $result")
+    println("doSomething result: $result")
+}
+
+fun doOperation(arg1: Int, arg2: Int, operation: (Int, Int) -> Int){
+    val result = operation(arg1, arg2)
+    println("doOperation result: $result")
 }
 
 fun main(){
-    multiplier(350945,754)
 
-    val name: String = "john"
     var mathOp: (Int,Int) -> Int
 
     mathOp = ::multiplier
@@ -29,5 +32,8 @@ fun main(){
 
     mathOp = ::divide
     mathOp(4,2)
+
+    doOperation(3,5,::multiplier)
+    doOperation(20,10,::divide)
 
 }
