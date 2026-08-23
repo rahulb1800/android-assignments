@@ -13,14 +13,16 @@ fun divide(a: Int, b: Int): Int{
     return result
 }
 
-fun doSomething(arg1: Int, arg2: Int, operation: (Int, Int) -> Int){
-    val result = operation(arg1, arg2)
-    println("doSomething result: $result")
-}
 
+//lambda expressions
 fun doOperation(arg1: Int, arg2: Int, operation: (Int, Int) -> Int){
     val result = operation(arg1, arg2)
     println("doOperation result: $result")
+}
+
+fun doSomething(arg1: Int, arg2: Int, operation: (Int, Int) -> Int){
+    val result = operation(arg1, arg2)
+    println("doSomething result: $result")
 }
 
 fun main(){
@@ -35,5 +37,8 @@ fun main(){
 
     doOperation(3,5,::multiplier)
     doOperation(20,10,::divide)
+
+    //trailing lambda
+    doOperation(13,5){a,b -> a/b}
 
 }

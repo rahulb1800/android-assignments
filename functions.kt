@@ -47,7 +47,7 @@ fun convert(names: Array<String?>){
     //convert name in array into uppercase
     //use exploit null check, safe call operator elvis operator, and assertion operator
 
-    
+
     //null check
     for (name in names) {
         if (name != null) {
