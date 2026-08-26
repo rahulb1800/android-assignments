@@ -1,6 +1,6 @@
 package com.pes.app1
 
-class student(var name:String, val rollno: Int = 1) {
+/* class student(var name:String, val rollno: Int = 1) {
 
     var marks: Int
     var age: Int = 15
@@ -92,3 +92,4 @@ fun main(){
     dev3.printInfo()
 }
 
+*/
